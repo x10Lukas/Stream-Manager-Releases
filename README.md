@@ -2,7 +2,8 @@
 
 Streamilo ist ein Programm für Windows, mit dem du deinen Twitch-Kanal steuerst oder in anderen Kanälen
 moderierst: Chat, Moderation, Giveaways, Commands, Automationen, Alerts, Soundboard, OBS und Statistik in
-einem Fenster. Hier findest du den Installer. Der Quellcode ist nicht öffentlich.
+einem Fenster. Für Ubuntu gibt es eine Testversion. Hier findest du die Installer. Der Quellcode ist nicht
+öffentlich.
 
 **[Neueste Version herunterladen](https://github.com/x10Lukas/Stream-Manager-Releases/releases/latest)**
 
@@ -13,6 +14,8 @@ Wie du alles bedienst, steht im [Handbuch](HANDBUCH.md).
 > einem wichtigen Stream zum ersten Mal.
 
 ## Installieren
+
+### Windows
 
 Du brauchst Windows 10 oder 11 und ein Twitch-Konto.
 
@@ -30,6 +33,22 @@ Get-FileHash .\Streamilo_<Version>_x64-setup.exe
 ```
 
 Neue Versionen findet Streamilo danach selbst. Installiert werden sie erst nach deinem Klick.
+
+### Ubuntu (Testversion)
+
+Du brauchst Ubuntu 22.04 oder neuer, 64 Bit (x86_64), und ein Twitch-Konto.
+
+1. Lade unter „Assets“ die Datei `Streamilo_<Version>_amd64.deb` in den Ordner Downloads.
+2. Öffne ein Terminal und gib das ein, mit der richtigen Versionsnummer:
+
+   ```bash
+   sudo apt install ~/Downloads/Streamilo_<Version>_amd64.deb
+   ```
+
+3. Starte Streamilo aus dem Anwendungsmenü.
+
+Die Prüfsumme zeigt `sha256sum ~/Downloads/Streamilo_<Version>_amd64.deb`. Neue Versionen installierst du
+genauso von Hand. Was unter Linux noch anders ist, steht im [Handbuch](HANDBUCH.md#ubuntu).
 
 ## Client-ID holen
 
@@ -64,9 +83,9 @@ dieselben Schritte, später auch unter **Einstellungen → Twitch → Anleitung 
 | Der Browser zeigt „invalid client“                 | Die Client-ID stimmt nicht. Oft ist es versehentlich ein Client-Geheimnis, beide sehen gleich aus                                                   |
 | Die App meldet, dass Twitch ein Geheimnis verlangt | Der Client-Typ ist „Vertraulich“ und lässt sich nicht ändern. Registriere eine neue Anwendung mit dem Typ „Öffentlich“ und trag deren Client-ID ein |
 
-Die App merkt sich die Anmeldung in der Windows-Anmeldeinformationsverwaltung. Benutzt du sie länger
-als 30 Tage nicht, meldest du dich neu an. Unter **Berechtigungen** siehst du, was die App darf und
-wofür sie es braucht.
+Die App merkt sich die Anmeldung in der Windows-Anmeldeinformationsverwaltung, unter Ubuntu im
+Schlüsselbund. Benutzt du sie länger als 30 Tage nicht, meldest du dich neu an. Unter **Berechtigungen**
+siehst du, was die App darf und wofür sie es braucht.
 
 ## Datenschutz
 

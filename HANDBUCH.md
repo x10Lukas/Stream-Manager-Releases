@@ -19,6 +19,8 @@ So richtest du Streamilo ein und benutzt es.
 
 ## Installieren
 
+### Windows
+
 Du brauchst Windows 10 oder 11.
 
 1. Starte `Streamilo_<Version>_x64-setup.exe`.
@@ -31,6 +33,26 @@ Du brauchst Windows 10 oder 11.
 
 Fehlt auf dem PC die WebView2-Laufzeit von Microsoft, lädt der Installer sie nach. Bei Windows 11 ist
 sie schon dabei.
+
+### Ubuntu
+
+Die Version für Linux ist zum Testen gedacht. Du brauchst Ubuntu 22.04 oder neuer, 64 Bit (x86_64).
+
+1. Lade `Streamilo_<Version>_amd64.deb` von der offiziellen Seite in den Ordner Downloads.
+2. Öffne ein Terminal und gib das ein, mit der richtigen Versionsnummer:
+
+   ```bash
+   sudo apt install ~/Downloads/Streamilo_<Version>_amd64.deb
+   ```
+
+3. Danach steht Streamilo im Anwendungsmenü.
+
+Was unter Linux anders ist:
+
+- Updates installierst du von Hand, siehe [Von Hand installieren](#von-hand-installieren).
+- Globale Hotkeys gehen nur, wenn du beim Anmelden am Zahnrad **Ubuntu auf Xorg** wählst. Mit Wayland
+  sagt dir die App, dass sie nicht gehen. Neuere Ubuntu-Versionen bieten Xorg nicht mehr an.
+- Kopierst du die Overlay-Adresse, füg sie ein, solange Streamilo läuft.
 
 ## Erster Start
 
@@ -78,9 +100,9 @@ dieselben Schritte, später auch unter **Einstellungen → Twitch → Anleitung 
 | Der Browser zeigt „invalid client“                 | Die Client-ID stimmt nicht. Oft ist es versehentlich ein Client-Geheimnis, beide sehen gleich aus                                                   |
 | Die App meldet, dass Twitch ein Geheimnis verlangt | Der Client-Typ ist „Vertraulich“ und lässt sich nicht ändern. Registriere eine neue Anwendung mit dem Typ „Öffentlich“ und trag deren Client-ID ein |
 
-Die App merkt sich die Anmeldung in der Windows-Anmeldeinformationsverwaltung. Benutzt du sie länger
-als 30 Tage nicht, meldest du dich neu an. Unter **Berechtigungen** siehst du, was die App darf und
-wofür sie es braucht.
+Die App merkt sich die Anmeldung in der Windows-Anmeldeinformationsverwaltung, unter Ubuntu im
+Schlüsselbund. Benutzt du sie länger als 30 Tage nicht, meldest du dich neu an. Unter **Berechtigungen**
+siehst du, was die App darf und wofür sie es braucht.
 
 ## OBS verbinden
 
@@ -278,6 +300,8 @@ Sicherungen ein, denn sie bestimmen Commands, Automationen und OBS-Adressen.
 
 ## Neue Version installieren
 
+Unter Windows geht das von selbst, unter Ubuntu [von Hand](#von-hand-installieren).
+
 Streamilo sucht selbst nach neuen Versionen und zeigt oben einen Hinweis. Unter **Einstellungen → Über**
 siehst du, was sich ändert. **Installieren und neu starten** lädt die Version, prüft ihre Signatur und startet
 die App neu. Deine Daten bleiben.
@@ -296,6 +320,8 @@ die App neu. Deine Daten bleiben.
 2. Starte den neuen Installer. Er ersetzt die alte Version, deine Daten bleiben. Fragt er, ob er die alte
    vorher deinstallieren soll, geht beides. Hak dabei nur nicht **Lösche die Anwendungsdaten** an.
 
+Unter Ubuntu lädst du das neue Paket und installierst es genauso wie beim ersten Mal.
+
 Ändert sich die Datenbank, legt die App beim ersten Start von selbst eine Kopie im Ordner `backups` an.
 
 Eine ältere Version kann die Datenbank einer neueren nicht öffnen und sagt das beim Start. Installiere
@@ -308,8 +334,11 @@ dann wieder die neuere.
 Deine Daten bleiben dabei liegen, falls du die App später wieder installierst. Sollen sie weg, hak im
 Deinstallationsprogramm **Lösche die Anwendungsdaten** an. Das lässt sich nicht rückgängig machen.
 
+Unter Ubuntu: `sudo apt remove streamilo`. Die Daten bleiben im Ordner `~/.local/share/de.lukas.streamilo`,
+den du danach selbst löschen kannst.
+
 Trenne vorher das Konto unter **Einstellungen → Twitch**. Dann widerruft die App ihren Zugang bei Twitch
-und löscht die Zugangsdaten aus Windows. Lösche genauso deine OBS-Profile, wenn du deren Passwörter
+und löscht die gespeicherten Zugangsdaten. Lösche genauso deine OBS-Profile, wenn du deren Passwörter
 nicht behalten willst.
 
 ## Datenschutz
