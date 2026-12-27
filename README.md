@@ -34,21 +34,29 @@ Get-FileHash .\Streamilo_<Version>_x64-setup.exe
 
 Neue Versionen findet Streamilo danach selbst. Installiert werden sie erst nach deinem Klick.
 
-### Ubuntu (Testversion)
+### Ubuntu
 
-Du brauchst Ubuntu 22.04 oder neuer, 64 Bit (x86_64), und ein Twitch-Konto.
+Du brauchst Ubuntu 22.04 oder neuer (64 Bit) und ein Twitch-Konto mit eingeschalteter Zwei-Faktor-Anmeldung.
 
-1. Lade unter „Assets“ die Datei `Streamilo_<Version>_amd64.deb` in den Ordner Downloads.
-2. Öffne ein Terminal und gib das ein, mit der richtigen Versionsnummer:
+1. Lade `Streamilo_0.9.0_amd64.deb` herunter: <https://github.com/x10Lukas/Stream-Manager-Releases/releases/latest>
+2. Öffne ein Terminal und gib ein:
 
    ```bash
-   sudo apt install ~/Downloads/Streamilo_<Version>_amd64.deb
+   sudo apt install ~/Downloads/Streamilo_0.9.0_amd64.deb
    ```
 
-3. Starte Streamilo aus dem Anwendungsmenü.
+   Heißt dein Ordner anders, pass den Pfad an.
+3. Starte Streamilo aus dem Anwendungsmenü und wähle Streamer oder Moderator.
+4. Hol dir eine kostenlose Client-ID bei Twitch. Die App führt dich Schritt für Schritt dorthin.
+5. Verbinde dein Twitch-Konto. Fragt Ubuntu nach dem Passwort für den Schlüsselbund, ist das normal: Dort liegt deine Anmeldung.
 
-Die Prüfsumme zeigt `sha256sum ~/Downloads/Streamilo_<Version>_amd64.deb`. Neue Versionen installierst du
-genauso von Hand. Was unter Linux noch anders ist, steht im [Handbuch](HANDBUCH.md#ubuntu).
+## Gut zu wissen
+
+- Nimm die App nicht gleich in einem wichtigen Stream zum ersten Mal.
+- Globale Hotkeys gehen mit Wayland nicht. Die App sagt das beim Einstellen.
+- Updates kommen unter Linux nicht von selbst. Eine neue Version installierst du genauso wie diese.
+- Klappt etwas nicht: **Einstellungen → Über → Logordner öffnen**. Die Dateien dort helfen bei der Suche. Zugangsdaten stehen nicht darin.
+- Entfernen: `sudo apt remove streamilo`
 
 ## Client-ID holen
 
