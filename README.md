@@ -1,3 +1,5 @@
+<h1 align="center">Streamilo</h1>
+
 <p align="center"><img src="streamilo-vorschau.png" alt="Streamilo: Dein Stream. Alles in einem Fenster." width="840"></p>
 
 <p align="center">
@@ -7,8 +9,6 @@
   <a href="https://streamilo.vercel.app/"><img src="https://img.shields.io/badge/Webseite-streamilo.vercel.app-0e8fb3?labelColor=1a1230&amp;style=flat" alt="Webseite"></a>
   <a href="HANDBUCH.md"><img src="https://img.shields.io/badge/Handbuch-lesen-15803d?labelColor=1a1230&amp;style=flat" alt="Handbuch"></a>
 </p>
-
-# Streamilo
 
 Streamilo ist ein Programm für Windows, mit dem du deinen Twitch-Kanal steuerst oder in anderen Kanälen
 moderierst: Chat, Moderation, Giveaways, Commands, Automationen, Alerts, Soundboard, OBS und Statistik in
