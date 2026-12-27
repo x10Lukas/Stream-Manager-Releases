@@ -1,4 +1,14 @@
-<p align="center"><img src="streamilo.png" alt="Streamilo" width="360"></p>
+<p align="center"><img src="streamilo-vorschau.png" alt="Streamilo: Dein Stream. Alles in einem Fenster." width="840"></p>
+
+<p align="center">
+  <a href="https://github.com/x10Lukas/Stream-Manager-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/x10Lukas/Stream-Manager-Releases?label=Version&amp;color=8b45ff&amp;labelColor=1a1230&amp;style=flat" alt="Neueste Version"></a>
+  <a href="#windows"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2f7fd6?labelColor=1a1230&amp;style=flat" alt="Windows 10 und 11"></a>
+  <a href="#ubuntu"><img src="https://img.shields.io/badge/Ubuntu-ab%2022.04-d9480f?labelColor=1a1230&amp;style=flat" alt="Ubuntu ab 22.04"></a>
+  <a href="https://streamilo.vercel.app/"><img src="https://img.shields.io/badge/Webseite-streamilo.vercel.app-0e8fb3?labelColor=1a1230&amp;style=flat" alt="Webseite"></a>
+  <a href="HANDBUCH.md"><img src="https://img.shields.io/badge/Handbuch-lesen-15803d?labelColor=1a1230&amp;style=flat" alt="Handbuch"></a>
+</p>
+
+# Streamilo
 
 Streamilo ist ein Programm für Windows, mit dem du deinen Twitch-Kanal steuerst oder in anderen Kanälen
 moderierst: Chat, Moderation, Giveaways, Commands, Automationen, Alerts, Soundboard, OBS und Statistik in
@@ -46,6 +56,7 @@ Du brauchst Ubuntu 22.04 oder neuer (64 Bit) und ein Twitch-Konto mit eingeschal
    ```
 
    Heißt dein Ordner anders, pass den Pfad an.
+
 3. Starte Streamilo aus dem Anwendungsmenü und wähle Streamer oder Moderator.
 4. Hol dir eine kostenlose Client-ID bei Twitch. Die App führt dich Schritt für Schritt dorthin.
 5. Verbinde dein Twitch-Konto. Fragt Ubuntu nach dem Passwort für den Schlüsselbund, ist das normal: Dort liegt deine Anmeldung.
