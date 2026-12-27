@@ -1,6 +1,6 @@
-<h1 align="center">Streamilo</h1>
+# Streamlio V0.9.0
 
-<p align="center"><img src="streamilo-vorschau.png" alt="Streamilo: Dein Stream. Alles in einem Fenster." width="840"></p>
+![Streamlio](https://github.com/x10Lukas/Stream-Manager-Releases/blob/main/streamilo-vorschau.png)
 
 <p align="center">
   <a href="https://github.com/x10Lukas/Stream-Manager-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/x10Lukas/Stream-Manager-Releases?label=Version&amp;color=8b45ff&amp;labelColor=1a1230&amp;style=flat" alt="Neueste Version"></a>
