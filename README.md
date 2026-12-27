@@ -1,1 +1,79 @@
-# Stream-Manager-Releases
+<p align="center"><img src="streamilo.png" alt="Streamilo" width="360"></p>
+
+Streamilo ist ein Programm für Windows, mit dem du deinen Twitch-Kanal steuerst oder in anderen Kanälen
+moderierst: Chat, Moderation, Giveaways, Commands, Automationen, Alerts, Soundboard, OBS und Statistik in
+einem Fenster. Hier findest du den Installer. Der Quellcode ist nicht öffentlich.
+
+**[Neueste Version herunterladen](https://github.com/x10Lukas/Stream-Manager-Releases/releases/latest)**
+
+Wie du alles bedienst, steht im [Handbuch](HANDBUCH.md).
+
+> **Das ist eine frühe Version.** Die automatischen Tests laufen gegen Nachbauten von Twitch und OBS. Mit
+> den echten Diensten ist noch nicht jede Funktion ausprobiert. Nimm Streamilo deshalb nicht gleich in
+> einem wichtigen Stream zum ersten Mal.
+
+## Installieren
+
+Du brauchst Windows 10 oder 11 und ein Twitch-Konto.
+
+1. Lade unter „Assets“ die Datei `Streamilo_<Version>_x64-setup.exe` und starte sie.
+2. Windows meldet „Der Computer wurde durch Windows geschützt“. Das liegt daran, dass der Installer kein
+   gekauftes Zertifikat hat und Windows ihn deshalb nicht kennt. Klick auf **Weitere Informationen** und
+   dann auf **Trotzdem ausführen**, aber nur, wenn du die Datei von dieser Seite hast.
+3. Folge dem Installer. Er braucht keine Administratorrechte.
+
+Ob die Datei unverändert ist, prüfst du in PowerShell. Die Prüfsumme muss dieselbe sein wie in der
+Beschreibung der Version:
+
+```powershell
+Get-FileHash .\Streamilo_<Version>_x64-setup.exe
+```
+
+Neue Versionen findet Streamilo danach selbst. Installiert werden sie erst nach deinem Klick.
+
+## Client-ID holen
+
+Twitch verlangt, dass jedes Programm dort registriert ist. Das machst du einmal selbst, es ist
+kostenlos. Du bekommst dabei eine **Client-ID**, die du in die App einträgst. Die App führt dich durch
+dieselben Schritte, später auch unter **Einstellungen → Twitch → Anleitung zeigen**.
+
+1. **Zwei-Faktor-Anmeldung prüfen.** Ohne sie lässt Twitch niemanden eine Anwendung registrieren. Du
+   schaltest sie unter <https://www.twitch.tv/settings/security> ein. Lade danach die Konsole neu.
+2. **Neue Anwendung beginnen.** Öffne die Konsole unter <https://dev.twitch.tv/console/apps>, melde dich
+   mit deinem Twitch-Konto an und wähle den Knopf zum Registrieren (Register Your Application).
+3. **Formular ausfüllen:**
+
+   | Feld                     | Was hineingehört                                                                                                                              |
+   | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+   | Name                     | 3 bis 100 Zeichen, bei Twitch einmalig und ohne das Wort „Twitch“, zum Beispiel „Streamilo“ und dein Kanalname                                |
+   | OAuth Redirect URLs      | Hierhin schickt Twitch dich nach der Anmeldung zurück. Genau `http://localhost:17563/oauth/callback`, danach auf **Hinzufügen** (Add) klicken |
+   | Kategorie (Category)     | **Broadcaster Suite**                                                                                                                         |
+   | Client-Typ (Client Type) | **Öffentlich** (Public). Später lässt sich der Typ nicht mehr ändern                                                                          |
+
+   Bestätige **Ich bin kein Roboter** und klick auf **Erstellen** (Create).
+
+4. **Client-ID kopieren.** Klick in der Liste bei deiner Anwendung auf **Verwalten** (Manage). Dort steht
+   die Client-ID. Ein Client-Geheimnis brauchst du nicht. Erzeuge keines und trag nie eines in die App ein.
+5. **Client-ID eintragen,** speichern und auf **Mit Twitch verbinden** klicken. Dein Browser öffnet sich,
+   dort bestätigst du die Anmeldung.
+
+| Es klappt nicht?                                   | Das hilft                                                                                                                                           |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Twitch lehnt den Namen ab                          | Er ist schon vergeben oder enthält „Twitch“. Häng eine Zahl an                                                                                      |
+| Der Browser zeigt „redirect_mismatch“              | Die Adresse unter „OAuth Redirect URLs“ stimmt nicht genau. Sie beginnt mit `http`, nicht mit `https`, und hat am Ende keinen Schrägstrich          |
+| Der Browser zeigt „invalid client“                 | Die Client-ID stimmt nicht. Oft ist es versehentlich ein Client-Geheimnis, beide sehen gleich aus                                                   |
+| Die App meldet, dass Twitch ein Geheimnis verlangt | Der Client-Typ ist „Vertraulich“ und lässt sich nicht ändern. Registriere eine neue Anwendung mit dem Typ „Öffentlich“ und trag deren Client-ID ein |
+
+Die App merkt sich die Anmeldung in der Windows-Anmeldeinformationsverwaltung. Benutzt du sie länger
+als 30 Tage nicht, meldest du dich neu an. Unter **Berechtigungen** siehst du, was die App darf und
+wofür sie es braucht.
+
+## Datenschutz
+
+Streamilo hat keinen eigenen Server und schickt nichts an den Entwickler. Was auf deinem PC liegt und womit
+sich die App verbindet, steht unter [Datenschutz](DATENSCHUTZ.md).
+
+## Gut zu wissen
+
+- Streamilo ist kein Produkt von Twitch und steht in keiner Verbindung zu Twitch.
+- Die Lizenzen der enthaltenen freien Software stehen in der App unter **Einstellungen → Über**.
